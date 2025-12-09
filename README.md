@@ -122,6 +122,10 @@ The project is structured with modularity in mind:
   * **Advanced Logging:** Both versions utilize structured logging to help debug login issues.
 
 -----
+## Video 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/xbDeKpMnPqM/0.jpg)](https://www.youtube.com/watch?v=xbDeKpMnPqM)
+
 
 ## 💸 Support & Donations
 
