@@ -164,7 +164,7 @@ If this tool saved you time or helped your project, consider supporting the deve
 Created by **Arian Lavi**
 
   * 🌐 GitHub: [Arianlavi](https://github.com/arianlavi)
-  * ✈️ Telegram: [@Arianlvi](https://t.me/Arianlvi)
+ 
 
 <div align="center"\>
 <sub\>Built with 💙 and Python</sub\>
